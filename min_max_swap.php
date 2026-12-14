@@ -22,9 +22,7 @@ foreach ($array as $key => $value) {
     if ($max < $value) {
         $max = $value;
         $max_index = $key;
-    }
-}
-
+  } }
 echo "\nМинимум: $min (кілті: $min_index)\n";
 echo "Максимум: $max (кілті: $max_index)\n";
 
